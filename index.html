@@ -294,9 +294,9 @@
     <h1>Paste it. <span class="r">Play it.</span> Keep it.</h1>
     <p class="sub">SimpleTube is the YouTube player with everything else stripped out. <strong>Paste a link or type a name, the first result just plays.</strong> Download it while it streams, and the file stays on your phone.</p>
     <div class="hero-cta">
-      <a class="btn btn-red btn-big dl-trigger" href="https://raw.githubusercontent.com/jordanalbiar/simpletube-apk/main/simpletube-v2.33.apk" download>
+      <a class="btn btn-red btn-big dl-trigger" href="https://raw.githubusercontent.com/jordanalbiar/simpletube-apk/main/simpletube-v2.34.apk" download>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
-        DOWNLOAD v2.33
+        DOWNLOAD v2.34
       </a>
       <a class="btn btn-dark btn-big" href="#how">HOW IT WORKS</a>
     </div>
@@ -529,13 +529,13 @@
   </section>
 
 
-  <!-- ============ NEW IN v2.33 ============ -->
+  <!-- ============ NEW IN v2.34 ============ -->
   <section class="section" id="new">
     <div class="section-head">
-      <h2>New in v2.33</h2>
+      <h2>New in v2.34</h2>
       <p>Optimized for the Motorola Razr and Android 16.</p>
     </div>
-    <p>The home page looks right now. The SimpleTube logo is bigger and sits below the TRENDING, LIVE, and NEW MUSIC buttons, filling the space down to the bottom bar. The minimized video is full aspect ratio at full width, with nothing cut off at the bottom, and the aspect is recomputed whenever the player size changes. When you pause on the home screen, RESUME sits over YouTube's own play button, right where your thumb expects it. And the Load with NSFWYouTube button now appears for age-restricted videos while minimized too, with the age limit checked on the main play path, so the option is there before the embed loads.</p>
+    <p>Search and the home discovery feed no longer crash on Android 10, 11, and 12. The video lookup library called a method that only exists from Android 13 on, so every search crashed on older devices. It now checks the Android version at runtime and uses the older method on devices below Android 13, while newer devices keep the exact same call as before. If you run SimpleTube on an older tablet or phone, search works again.</p>
     <p>Settings has real update buttons instead of a line of text to tap. When CHECK FOR UPDATES finds a newer version, a red DOWNLOAD button with a GitHub icon appears, tap it and the download starts with live percentage, bytes, and speed below it, and the button stays disabled while it downloads. When the download finishes, a green INSTALL button appears on its right, with the version and file size under the row, and both buttons hide after install until a new check finds a newer download. The SimpleTube logo sits below the TRENDING, LIVE, and NEW MUSIC buttons, filling the space down to the bottom bar. Shorts stay out of the way until you ask for them. A SHORTS toggle in search, subscriptions, and channel feeds shows or hides Shorts, and they are hidden by default, with no re-fetch when you flip it. Favorites gets a Shorts tab that shows every favorited Short across all playlists, with its own empty-state illustration. Update downloads show live progress in Settings, with percentage, bytes, and speed, and the install screen opens when the download finishes. Pause and resume buttons read the right way round, the audio-only card sits above the logo with a FULL PLAYER button to go back to the full player, and history rows show a Watch Later button next to the favorite heart. The v2.1 through v2.16 features are still in: the home mini player, Subscriptions over lightweight RSS, the radio, audio only, and sleep timer banners, the notification panel widget, and device performance presets LOW, BALANCED, and HIGH.</p>
     <img src="https://raw.githubusercontent.com/jordanalbiar/simpletube-apk/main/radio-banner.webp" alt="Radio mode banner" style="width:100%;border-radius:12px;display:block;margin:16px 0" />
     <p>Radio Mode: when the queue runs out, it keeps playing the next video automatically.</p>
@@ -551,16 +551,16 @@
     <div class="dl-cards">
       <div class="dl-card">
     <h2>Get SimpleTube</h2>
-    <p>Version 2.33, with a bigger logo below the buttons, the minimized video at full aspect ratio, RESUME over YouTube's own play button, and the NSFW button while minimized. Install it right over your current version; your queue, favorites and downloads carry over. Optimized for the Motorola Razr and Android 16.</p>
+    <p>Version 2.34, with the Android 10, 11, and 12 crash fix: search and the home discovery feed no longer crash on those devices. Install it right over your current version; your queue, favorites and downloads carry over. Optimized for the Motorola Razr and Android 16.</p>
     <div class="dl-meta">
-      <span><b>v2.33</b> · Android APK</span>
+      <span><b>v2.34</b> · Android APK</span>
       <span><b>4.6 MB</b></span>
       <span>Direct download</span>
     </div>
     <br />
-    <a class="btn btn-red btn-big dl-trigger" href="https://raw.githubusercontent.com/jordanalbiar/simpletube-apk/main/simpletube-v2.33.apk" download>
+    <a class="btn btn-red btn-big dl-trigger" href="https://raw.githubusercontent.com/jordanalbiar/simpletube-apk/main/simpletube-v2.34.apk" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
-      DOWNLOAD SIMPLETUBE v2.33
+      DOWNLOAD SIMPLETUBE v2.34
     </a>
     <p class="dl-note">Sideloading: allow installs from your browser when Android asks, then open the file.</p>
       </div>
@@ -589,7 +589,7 @@
 <footer>
   <div class="wrap foot">
     <div class="brand"><span class="tube" aria-hidden="true"></span>SimpleTube</div>
-    <p>An Albiar build · SimpleTube v2.33 · Paste it. Play it. Keep it.</p>
+    <p>An Albiar build · SimpleTube v2.34 · Paste it. Play it. Keep it.</p>
   </div>
 </footer>
 
@@ -604,7 +604,7 @@
     </div>
     <div class="dlg-actions">
       <button class="btn btn-dark" id="dlgCancel" type="button">CANCEL</button>
-      <button class="btn btn-red" id="dlgAccept" type="button">I ACCEPT: DOWNLOAD v2.33</button>
+      <button class="btn btn-red" id="dlgAccept" type="button">I ACCEPT: DOWNLOAD v2.34</button>
     </div>
   </div>
 </div>
